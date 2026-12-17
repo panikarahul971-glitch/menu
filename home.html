@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        home page
+    </title>
+    <style>
+        * {
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+
+        .head {
+            margin: 0%;
+            padding: 30px;
+            box-sizing: border-box;
+            font-family: fantasy;
+            display: flex;
+            justify-content: space-between;
+            background-color: blueviolet;
+            color: chartreuse;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: blue;
+        }
+
+        input {
+            padding: 10px;
+            border-radius: 10px;
+            width: 300px;
+            height: 30px;
+        }
+
+        #nav {
+            margin: 15px;
+            padding: 15px;
+            border: 5px solid black;
+            border-radius: 10px;
+            border-width: 100%;
+            background-color: azure;
+        }
+
+        p {
+            color: fuchsia
+        }
+
+        li {
+            padding: 0;
+            border: 4px solid blanchedalmond;
+            border-radius: 15px;
+            box-sizing: border-box;
+        }
+
+        img {
+            border-radius: 15px;
+        }
+
+        .src {
+            margin: 10px;
+            border: 4px dotted aliceblue;
+            border-radius: 20px;
+        }
+
+        .roll {
+            overflow: hidden;
+            width: 100%;
+            padding: 20px 0;
+            mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+            -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+        }
+
+        ul {
+            display: flex;
+            gap: 20px;
+            width: max-content;
+            animation: scrollMarquee 25s linear infinite;
+        }
+
+        .roll:hover .rull {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollMarquee {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="head">
+        <h1>THINGS TO SHOP</h1>
+        <input style="border-radius: 20px; width: ;" type="text" placeholder="Search">
+    </div>
+    <div>
+        <h3 style="font-family: 'Lucida Sans Unicode'; font-size: larger; text-align: center;">
+            Top Rated food 👨🏻‍🍳 </h3>
+        <div class="roll">
+            <ul roll="rull">
+                <li class="round">
+                    <img loading="lazy" width="209" height="112" class="full"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBqLrCm_MLGJbwMoH9L2Hnaq4kKs8LgjENj4cV4mtBlA&s=10"
+                        alt="UPLOAD">
+                </li>
+                <li class="round">
+                    <img loading="lazy" width="209" height="112" class="full"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS7zOfQ5vm8iRtrXdfL2Pn2tBKyPYfC4LNktZXUQ9BJA&s=10"
+                        alt="UPLOAD">
+                </li>
+                <li class="round">
+                    <img loading="lazy" width="209" height="112" class="full"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfrRHdXXkVyWcB_3AP45yXQgrsX9YabgBtAfkDQStjYA&s=10"
+                        alt="UPLOAD">
+                </li>
+                <li class="round">
+                    <img loading="lazy" width="209" height="112" class="full"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg6Q9gTIAqlhsRaHWt5xncd_3YPXbv1wApwZtF7cD4Xw&s=10"
+                        alt="UPLOAD">
+                </li>
+                <li class="round">
+                    <img loading="lazy" width="209" height="112" class="full"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ_7IhDkRxYBTJ-sSuTA0EDCyf_269iS04bXa0h2_S8w&s=10"
+                        alt="UPLOAD">
+                </li>
+                <li class="round">
+                    <img loading="lazy" width="209" height="112" class="full"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ11CAWx84xynMtOi83_G4rsE6hA_insxLk_ZR1YTKBqQ&s=10"
+                        alt="UPLOAD">
+                </li>
+                <li class="round">
+                    <img loading="lazy" width="209" height="112" class="full"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBqLrCm_MLGJbwMoH9L2Hnaq4kKs8LgjENj4cV4mtBlA&s=10"
+                        alt="UPLOAD">
+                </li>
+            </ul>
+        </div>
+        <div class="nav">
+            <nav>
+                <div id="nav">
+                    <a href="a.html">HOME</a>
+                    <p>Taaza aur swadisht vayanjan ka khazana</p>
+                </div>
+                <div id="nav">
+                    <a href="product.html">ABOUT</a>
+                    <p>Hum shuddh desi vayanjan wala hai</p>
+                </div>
+                <div id="nav">
+                    <a href="location.html">LOCATION</a>
+                    <p> Hamare store se sheedhe aapke pass</p>
+                </div>
+                <div id="nav">
+                    <a href="connect.html">CONTACT US</a>
+                    <p>jaankari ke liye humse kabhi bhi sampark karein</p>
+                </div>
+
+            </nav>
+            <div>
+                <img class="src"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY5awcB1AXE5nP9WNyXaZWxTU_etrSSEE4pKn5bQdDug&s=10"
+                    alt="Uploading.." width="680" height="420">
+            </div>
+        </div>
+    </div>
+    <div style="background-color: bisque; padding: 100px; align-items: center;">
+        <p style="text-align: center;">
+            &copy: Menubar -- practice page by student.700092
+        </p>
+    </div>
+</body>
+
+</html>
